@@ -73,6 +73,8 @@
   * Settings > System > Optional features > View or edit optional features > Graphics Tools
 * [RenderDoc](https://renderdoc.org/)
 * [scc](https://github.com/boyter/scc)
+* [Beyond Compare](https://www.scootersoftware.com/)
+* [VulkanSDK](https://vulkan.lunarg.com/sdk/home)
 
 ## Multimedia software
 
