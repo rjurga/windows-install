@@ -45,6 +45,7 @@
 * [7-Zip](https://www.7-zip.org/)
 * [Everything](https://www.voidtools.com/)
 * [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html)
+* [GPU-Z](https://www.techpowerup.com/gpuz/)
 * [HWMonitor](https://www.cpuid.com/softwares/hwmonitor.html)
 * [System Informer](https://systeminformer.sourceforge.io/)
 
